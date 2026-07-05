@@ -1,45 +1,117 @@
-/**
- * Sample React Native App
- * https://github.com/facebook/react-native
- *
- * @format
- */
+import { createStaticNavigation } from '@react-navigation/native';
+import { createNativeStackNavigator } from '@react-navigation/native-stack';
+import { createNativeBottomTabNavigator } from '@bottom-tabs/react-navigation';
+import Index from './features/index';
+import Register from './features/register';
+import PopularBooksPage from './features/popularBooks';
+import BookDetails from './features/bookDetails';
+import Login from './features/login';
+import BookContent from './features/bookContent';
+import ContinueReading from './features/continueReading';
+import FavouriteBooks from './features/favouriteBooks';
+import ReadingCompleted from './features/readingCompleted';
+import Profile from './features/profile';
 
-import { NewAppScreen } from '@react-native/new-app-screen';
-import { StatusBar, StyleSheet, useColorScheme, View } from 'react-native';
-import {
-  SafeAreaProvider,
-  useSafeAreaInsets,
-} from 'react-native-safe-area-context';
+const MainTabs = createNativeBottomTabNavigator({
+  tabBarActiveTintColor: '#3E2F1C',
+  tabBarInactiveTintColor: '#8A7E72',
+  tabBarStyle: {
+    backgroundColor: '#D9D9D9',
+  },
+  screens: {
+    PopularBooks: {
+      screen: PopularBooksPage,
+      options: {
+        tabBarIcon: () => require('./assets/tab-home.png'),
+      },
+    },
+    ContinueReading: {
+      screen: ContinueReading,
+      options: {
+        tabBarIcon: () => require('./assets/tab-book.png'),
+      },
+    },
 
-function App() {
-  const isDarkMode = useColorScheme() === 'dark';
-
-  return (
-    <SafeAreaProvider>
-      <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
-      <AppContent />
-    </SafeAreaProvider>
-  );
-}
-
-function AppContent() {
-  const safeAreaInsets = useSafeAreaInsets();
-
-  return (
-    <View style={styles.container}>
-      <NewAppScreen
-        templateFileName="App.tsx"
-        safeAreaInsets={safeAreaInsets}
-      />
-    </View>
-  );
-}
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
+    Profile: {
+      screen: Profile,
+      options: {
+        tabBarIcon: () => require('./assets/tab-profile.png'),
+      },
+    },
   },
 });
+
+const RootStack = createNativeStackNavigator({
+  screens: {
+    Index: {
+      screen: Index,
+      options: {
+        headerShown: false,
+      },
+    },
+    Login: {
+      screen: Login,
+      options: {
+        headerShown: false,
+      },
+    },
+    Register: {
+      screen: Register,
+      options: {
+        headerShown: false,
+      },
+    },
+    MainTabs: {
+      screen: MainTabs,
+      options: {
+        headerShown: false,
+      },
+    },
+    BookDetails: {
+      screen: BookDetails,
+      options: {
+        headerShown: false,
+      },
+    },
+    BookContent: {
+      screen: BookContent,
+      options: {
+        headerShown: false,
+      },
+    },
+    ContinueReading: {
+      screen: ContinueReading,
+      options: {
+        headerShown: false,
+      },
+    },
+    FavouriteBooks: {
+      screen: FavouriteBooks,
+      options: {
+        headerShown: false,
+      },
+    },
+    ReadingCompleted: {
+      screen: ReadingCompleted,
+      options: {
+        headerShown: false,
+      },
+    },
+    Profile: {
+      screen: Profile,
+      options: {
+        headerShown: false,
+      },
+    }
+  }
+})
+
+const Navigation = createStaticNavigation(RootStack);
+
+function App() {
+
+  return <Navigation />;
+}
+
 
 export default App;
