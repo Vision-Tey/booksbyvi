@@ -1,4 +1,5 @@
 import { View, Text, StyleSheet } from 'react-native';
+import { FONTS } from '../constants/fonts';
 
 export default function MeetTheMinds({ paddingTop }: any) {
     return (
@@ -19,6 +20,7 @@ const meetTheMindsStyles = StyleSheet.create({
     },
     title: {
         fontSize: 24,
-        color: '#fff'
+        color: '#fff',
+        fontFamily: FONTS.heading,
     }
 })

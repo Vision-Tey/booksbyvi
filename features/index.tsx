@@ -2,6 +2,7 @@ import { View, Text, StyleSheet, TouchableOpacity, StatusBar } from 'react-nativ
 import { useNavigation, NavigationProp } from '@react-navigation/native';
 import ImageBackgroundComponent from '../components/common/ImageBg';
 import MeetTheMinds from '../components/MeetTheMinds';
+import { FONTS } from '../constants/fonts';
 
 type RootStackParamList = {
     Register: undefined;
@@ -57,11 +58,12 @@ const indexStyles = StyleSheet.create({
     buttonText: {
         color: '#000000',
         fontSize: 16,
-        fontWeight: 'bold'
+        fontFamily: FONTS.bodySemiBold,
     },
     buttonSubText: {
         color: '#000000',
-        fontSize: 12
+        fontSize: 12,
+        fontFamily: FONTS.bodySemiBold,
     }
 })
 

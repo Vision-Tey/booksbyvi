@@ -1,12 +1,16 @@
 import { View, Text, StyleSheet, TouchableOpacity } from 'react-native';
+import { useNavigation, NavigationProp } from '@react-navigation/native';
 import MeetTheMinds from '../components/MeetTheMinds';
 import GetStarted from '../components/GetStarted';
 import ButtonComponent from '../components/Button';
 import TextInputComponent from '../components/common/TextInput';
 import ImageBackgroundComponent from '../components/common/ImageBg';
+import { FONTS } from '../constants/fonts';
 
 
 export default function Register() {
+        const navigation = useNavigation<NavigationProp<any>>();
+    
     return (
 
         <ImageBackgroundComponent>
@@ -18,7 +22,7 @@ export default function Register() {
                     <TextInputComponent placeholder='Password' secureTextEntry={true} />
                     <TextInputComponent placeholder='Confirm Password' secureTextEntry={true} />
 
-                    <TouchableOpacity style={registerStyles.button} onPress={() => { }}>
+                    <TouchableOpacity style={registerStyles.button} onPress={() => navigation.navigate('Login')}>
                         <Text style={registerStyles.buttonText}>GET STARTED</Text>
                     </TouchableOpacity>
                 </View>
@@ -60,7 +64,7 @@ const registerStyles = StyleSheet.create({
     buttonText: {
         color: '#000000',
         fontSize: 16,
-        fontWeight: 'bold',
+        fontFamily: FONTS.bodySemiBold,
 
     },
 })

@@ -1,6 +1,9 @@
 import { createStaticNavigation } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import { createNativeBottomTabNavigator } from '@bottom-tabs/react-navigation';
+import BootSplash from "react-native-bootsplash";
+import { useEffect } from "react";
+
 import Index from './features/index';
 import Register from './features/register';
 import PopularBooksPage from './features/popularBooks';
@@ -13,6 +16,7 @@ import ReadingCompleted from './features/readingCompleted';
 import Profile from './features/profile';
 
 const MainTabs = createNativeBottomTabNavigator({
+  labeled: false,
   tabBarActiveTintColor: '#3E2F1C',
   tabBarInactiveTintColor: '#8A7E72',
   tabBarStyle: {
@@ -22,20 +26,20 @@ const MainTabs = createNativeBottomTabNavigator({
     PopularBooks: {
       screen: PopularBooksPage,
       options: {
-        tabBarIcon: () => require('./assets/tab-home.png'),
+        tabBarIcon: () => require('./assets/homeIcon-1.png'),
       },
     },
     ContinueReading: {
       screen: ContinueReading,
       options: {
-        tabBarIcon: () => require('./assets/tab-book.png'),
+        tabBarIcon: () => require('./assets/bookIcon-1.png'),
       },
     },
 
     Profile: {
       screen: Profile,
       options: {
-        tabBarIcon: () => require('./assets/tab-profile.png'),
+        tabBarIcon: () => require('./assets/profileIcon-1.png'),
       },
     },
   },
@@ -109,8 +113,14 @@ const RootStack = createNativeStackNavigator({
 const Navigation = createStaticNavigation(RootStack);
 
 function App() {
+  useEffect(() => {
+    BootSplash.hide({ fade: true });
+  }, []);
 
-  return <Navigation />;
+
+  return <Navigation
+     onReady={() => BootSplash.hide({ fade: true })}
+  />;
 }
 
 

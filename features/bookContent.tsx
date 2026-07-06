@@ -1,6 +1,7 @@
 import { View, Text, Image, StyleSheet, TouchableOpacity } from 'react-native';
 import Image2BackgroundComponent from '../components/common/ImageBg2';
 import TopBar from '../components/common/TopBar';
+import { FONTS } from '../constants/fonts';
 
 import books from '../constants/data';
 import BookDetailsCard from '../components/BookDetailsCard';
@@ -12,7 +13,7 @@ export default function BookContent({ route }: any) {
     if (!book) {
         return (
             <View style={styles.container}>
-                <Text>Book not found</Text>
+                <Text style={styles.notFound}>Book not found</Text>
             </View>
         );
     }
@@ -78,11 +79,14 @@ const styles = StyleSheet.create({
     buttonText: {
         fontSize: 24 as const,
         color: '#5F1414' as const,
-        fontWeight: 'bold' as const,
+        fontFamily: FONTS.bodySemiBold,
     },
     subText: {
         fontSize: 16 as const,
         color: '#5F1414' as const,
-
+        fontFamily: FONTS.bodySemiBold,
+    },
+    notFound: {
+        fontFamily: FONTS.bodySemiBold,
     },
 });

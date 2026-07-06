@@ -6,6 +6,7 @@ import ContinueReadingBookCard from '../components/ContinueReadingBookCard';
 
 import books from '../constants/data';
 import Image2BackgroundComponent from '../components/common/ImageBg2';
+import { FONTS } from '../constants/fonts';
 
 export default function FavouriteBooks() {
     return (
@@ -47,7 +48,7 @@ const styles = StyleSheet.create({
     },
     title: {
         fontSize: 24,
-        fontWeight: 'bold',
+        fontFamily: FONTS.bodySemiBold,
         marginBottom: 20,
         color: '#D9D9D9',
         alignSelf: 'flex-start',

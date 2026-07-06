@@ -11,6 +11,11 @@
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		C768988B645B40A9B8428232 /* IrishGrover-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = CF860BA6640B416DB6BD5DE8 /* IrishGrover-Regular.ttf */; };
+		76B24241F51F41D8A69CAE80 /* JacquesFrancois-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = EE3FF113985D49FDAC12B8E0 /* JacquesFrancois-Regular.ttf */; };
+		350E1DDAF5004C6C95F104B2 /* Jua-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 83C3A89317CA4AA69AB28222 /* Jua-Regular.ttf */; };
+		F5747D2A98D64329B00ADB83 /* BootSplash.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 1995A76E2D8F423CBD02E88A /* BootSplash.storyboard */; };
+		2695365ADD0F4B71992F7E32 /* Colors.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = ECD4CE7B5EB0404F9F74EA34 /* Colors.xcassets */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -24,6 +29,11 @@
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = firstCLIApp/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = firstCLIApp/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		CF860BA6640B416DB6BD5DE8 /* IrishGrover-Regular.ttf */ = {isa = PBXFileReference; name = "IrishGrover-Regular.ttf"; path = "../assets/fonts/IrishGrover-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		EE3FF113985D49FDAC12B8E0 /* JacquesFrancois-Regular.ttf */ = {isa = PBXFileReference; name = "JacquesFrancois-Regular.ttf"; path = "../assets/fonts/JacquesFrancois-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		83C3A89317CA4AA69AB28222 /* Jua-Regular.ttf */ = {isa = PBXFileReference; name = "Jua-Regular.ttf"; path = "../assets/fonts/Jua-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		1995A76E2D8F423CBD02E88A /* BootSplash.storyboard */ = {isa = PBXFileReference; name = "BootSplash.storyboard"; path = "firstCLIApp/BootSplash.storyboard"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		ECD4CE7B5EB0404F9F74EA34 /* Colors.xcassets */ = {isa = PBXFileReference; name = "Colors.xcassets"; path = "firstCLIApp/Colors.xcassets"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = folder.assetcatalog; explicitFileType = undefined; includeInIndex = 0; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -46,6 +56,8 @@
 				13B07FB61A68108700A75B9A /* Info.plist */,
 				81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */,
 				13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */,
+				1995A76E2D8F423CBD02E88A /* BootSplash.storyboard */,
+				ECD4CE7B5EB0404F9F74EA34 /* Colors.xcassets */,
 			);
 			name = firstCLIApp;
 			sourceTree = "<group>";
@@ -74,6 +86,7 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				27761A25089740A7B9F77367 /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -96,6 +109,17 @@
 			);
 			path = Pods;
 			sourceTree = "<group>";
+		};
+		27761A25089740A7B9F77367 /* Resources */ = {
+			isa = "PBXGroup";
+			children = (
+				CF860BA6640B416DB6BD5DE8 /* IrishGrover-Regular.ttf */,
+				EE3FF113985D49FDAC12B8E0 /* JacquesFrancois-Regular.ttf */,
+				83C3A89317CA4AA69AB28222 /* Jua-Regular.ttf */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+			path = "";
 		};
 /* End PBXGroup section */
 
@@ -159,6 +183,11 @@
 			files = (
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				C768988B645B40A9B8428232 /* IrishGrover-Regular.ttf in Resources */,
+				76B24241F51F41D8A69CAE80 /* JacquesFrancois-Regular.ttf in Resources */,
+				350E1DDAF5004C6C95F104B2 /* Jua-Regular.ttf in Resources */,
+				F5747D2A98D64329B00ADB83 /* BootSplash.storyboard in Resources */,
+				2695365ADD0F4B71992F7E32 /* Colors.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

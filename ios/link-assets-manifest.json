@@ -1,0 +1,17 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "assets/fonts/IrishGrover-Regular.ttf",
+      "sha1": "1a134a1449a38ec302cf456f1223f2523d72c55c"
+    },
+    {
+      "path": "assets/fonts/JacquesFrancois-Regular.ttf",
+      "sha1": "5ed2af8cbf904d6b581d7e552c5ec7808668a270"
+    },
+    {
+      "path": "assets/fonts/Jua-Regular.ttf",
+      "sha1": "9122d54d461d57735caeeb843b9961a96225468b"
+    }
+  ]
+}

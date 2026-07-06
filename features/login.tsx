@@ -3,6 +3,7 @@ import { useNavigation, NavigationProp } from '@react-navigation/native';
 import MeetTheMinds from '../components/MeetTheMinds';
 import TextInputComponent from '../components/common/TextInput';
 import ImageBackgroundComponent from '../components/common/ImageBg';
+import { FONTS } from '../constants/fonts';
 
 
 
@@ -68,6 +69,6 @@ const loginStyles = StyleSheet.create({
     buttonText: {
         color: '#000000',
         fontSize: 16,
-        fontWeight: 'bold'
+        fontFamily: FONTS.bodySemiBold,
     },
 })

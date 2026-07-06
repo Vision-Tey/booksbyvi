@@ -3,6 +3,7 @@ import { useNavigation } from '@react-navigation/native';
 import { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import Image3BackgroundComponent from '../components/common/Image3Bg';
 import TopBar from '../components/common/TopBar';
+import { FONTS } from '../constants/fonts';
 
 export default function Profile() {
     const navigation = useNavigation<NativeStackNavigationProp<any>>();
@@ -102,7 +103,7 @@ const styles = StyleSheet.create({
     buttonText: {
         fontSize: 20 as const,
         color: '#000000' as const,
-        fontWeight: 'bold' as const,
+        fontFamily: FONTS.bodySemiBold,
     },
     imageContainer: {
         backgroundColor: '#D9D9D9',

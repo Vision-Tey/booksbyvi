@@ -1,4 +1,5 @@
 import { View, Text, Image, StyleSheet, TouchableOpacity } from 'react-native';
+import { FONTS } from '../constants/fonts';
 
 export default function ContinueReadingBookCard({ book, showProgress }: any) {
     return (
@@ -40,7 +41,7 @@ const styles = StyleSheet.create({
     },
     title: {
         fontSize: 16,
-        fontWeight: 'bold',
+        fontFamily: FONTS.bodySemiBold,
         margin: 10,
     },
     progressBar: {

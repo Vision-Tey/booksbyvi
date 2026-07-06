@@ -1,6 +1,7 @@
 import { Text, View, StyleSheet, TextInput, TouchableOpacity } from 'react-native';
 import { useNavigation } from '@react-navigation/native';
 import { NativeStackNavigationProp } from '@react-navigation/native-stack';
+import { FONTS } from '../../constants/fonts';
 
 export default function TopBar() {
     const navigation = useNavigation<NativeStackNavigationProp<any>>();
@@ -27,6 +28,7 @@ const topBarStyles = StyleSheet.create({
     },
     dots: {
         fontSize: 24,
+        fontFamily: FONTS.bodySemiBold,
         color: '#000',
         marginRight: 20,
         marginBottom: 15,

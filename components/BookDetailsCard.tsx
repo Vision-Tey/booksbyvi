@@ -1,6 +1,7 @@
 import { Text, View, Image, StyleSheet, TouchableOpacity } from 'react-native';
 import { useNavigation } from '@react-navigation/native';
 import { NativeStackNavigationProp } from '@react-navigation/native-stack';
+import { FONTS } from '../constants/fonts';
 
 type RootStackParamList = {
     BookDetails: { bookId: any };
@@ -52,6 +53,7 @@ const styles = StyleSheet.create({
     },
     text: {
         fontSize: 16,
+        fontFamily: FONTS.bodySemiBold,
         color: '#5F1414',
         paddingVertical: 5,
     },

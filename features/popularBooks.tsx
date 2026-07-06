@@ -4,6 +4,7 @@ import { View, Text, FlatList, StyleSheet } from 'react-native';
 import Image2BackgroundComponent from '../components/common/ImageBg2';
 import BooksCard from '../components/BooksCard';
 import TopBar from '../components/common/TopBar';
+import { FONTS } from '../constants/fonts';
 
 import  books  from '../constants/data';
 
@@ -53,7 +54,7 @@ const popularBooksStyles = StyleSheet.create({
     },
     text: {
         fontSize: 20,
-        fontWeight: 'bold' as const,
+        fontFamily: FONTS.subHeading,
         marginBottom: 10,
         color: '#fff',
         marginLeft: 30,
